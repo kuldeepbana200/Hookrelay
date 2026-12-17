@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="e9346a4e-36e8-4cfc-83e3-072b7d2c3683" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="JavaAutoRunManager">
+    <enabled-run-configurations>
+      <run-configuration type="MavenRunConfiguration" name="Clean &amp; Test" />
+    </enabled-run-configurations>
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="2.2481829267587518E-5" />
+      <entry key="MS500" value="0.20396239849033107" />
+      <entry key="S2" value="1.1300103371219148" />
+      <entry key="S5" value="1.5916396624572295" />
+      <entry key="S10" value="1.7841704373609932" />
+      <entry key="S30" value="1.9281172461956129" />
+      <entry key="S60" value="2.258791998104445" />
+      <entry key="M2" value="5.2501403855349995" />
+      <entry key="M5" value="18.144656249771376" />
+      <entry key="M10" value="32.08087360492809" />
+      <entry key="M15" value="39.898618617800324" />
+      <entry key="M30" value="51.06362043827562" />
+      <entry key="H1" value="58.995157954101266" />
+      <entry key="H2" value="63.98990458393873" />
+      <entry key="H4" value="66.84698690145606" />
+      <entry key="D1" value="69.45180943609921" />
+      <entry key="W1" value="69.92110079243777" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0000000003953018" />
+      <entry key="S60" value="1.0000199369347378" />
+      <entry key="M2" value="1.0047992984973535" />
+      <entry key="M5" value="1.1884251022867902" />
+      <entry key="M10" value="1.8079837805369643" />
+      <entry key="M15" value="2.3804744721994746" />
+      <entry key="M30" value="3.4867976787643125" />
+      <entry key="H1" value="4.458987325404097" />
+      <entry key="H2" value="5.135161089305036" />
+      <entry key="H4" value="5.540080239763061" />
+      <entry key="D1" value="5.919131569574899" />
+      <entry key="W1" value="5.988338484346311" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.0011831428450394647" />
+      <entry key="MS500" value="0.46151638637555675" />
+      <entry key="S2" value="1.8415115320312079" />
+      <entry key="S5" value="2.4642204368099865" />
+      <entry key="S10" value="2.7182653646505086" />
+      <entry key="S30" value="2.905641169641324" />
+      <entry key="S60" value="3.2474835551329253" />
+      <entry key="M2" value="6.249098597371265" />
+      <entry key="M5" value="19.33006893229068" />
+      <entry key="M10" value="33.886505605417064" />
+      <entry key="M15" value="42.27701803084794" />
+      <entry key="M30" value="54.54885132316179" />
+      <entry key="H1" value="63.453101715644316" />
+      <entry key="H2" value="69.12444636040271" />
+      <entry key="H4" value="72.38672707013656" />
+      <entry key="D1" value="75.37087945885692" />
+      <entry key="W1" value="75.909430355684" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NaNpAWxYpn0taEUjoygl80QRQ7" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Maven.Clean & Test.executor": "Run",
+    "Maven.hookrelay [clean].executor": "Run",
+    "Maven.hookrelay [test].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Spring Boot.HookrelayApplication.executor": "Run",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/kuldeep/Downloads/HookRelay",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "settings.editor.selected.configurable": "air.chat.gui.settings"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\kuldeep\Downloads\HookRelay\backend" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Spring Boot.HookrelayApplication">
+    <configuration name="Clean &amp; Test" type="MavenRunConfiguration" factoryName="Maven">
+      <MavenSettings>
+        <option name="myGeneralSettings" />
+        <option name="myRunnerSettings" />
+        <option name="myRunnerParameters">
+          <MavenRunnerParameters>
+            <option name="cmdOptions" />
+            <option name="profiles">
+              <set />
+            </option>
+            <option name="goals">
+              <list>
+                <option value="clean" />
+                <option value="test" />
+              </list>
+            </option>
+            <option name="multimoduleDir" />
+            <option name="pomFileName" />
+            <option name="profilesMap">
+              <map />
+            </option>
+            <option name="projectsCmdOptionValues">
+              <list />
+            </option>
+            <option name="resolveToWorkspace" value="false" />
+            <option name="workingDirPath" value="$PROJECT_DIR$/backend" />
+          </MavenRunnerParameters>
+        </option>
+      </MavenSettings>
+      <method v="2" />
+    </configuration>
+    <configuration name="HookrelayApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <option name="ALTERNATIVE_JRE_PATH" value="$PROJECT_DIR$/../../../../Program Files/Eclipse Adoptium/jdk-21.0.13.10002-hotspot" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <module name="hookrelay" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.hookrelay.HookrelayApplication" />
+      <option name="VM_PARAMETERS" value="-Duser.timezone=Asia/Kolkata" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="Maven.Clean &amp; Test" />
+      <item itemvalue="Spring Boot.HookrelayApplication" />
+    </list>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="e9346a4e-36e8-4cfc-83e3-072b7d2c3683" name="Changes" comment="" />
+      <created>1797481399032</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797481399032</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
